@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOOVID — Monteur vidéo &amp; Créateur de formats courts</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .offres > h3 { margin: 48px 0 16px; }
+        .formules { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+        .formule { display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid rgba(128,128,128,.35); border-radius: 12px; }
+        .formule h4, .formule p { margin: 0; }
+        .formule .prix { font-size: 2rem; font-weight: 700; }
+        .formule ul { margin: 0; padding-left: 18px; flex: 1; line-height: 1.6; }
+        .formule a { text-align: center; justify-content: center; }
+        .formulaire { display: grid; gap: 14px; width: 100%; max-width: 520px; margin: 24px auto; text-align: left; }
+        .formulaire label { display: grid; gap: 6px; }
+        .formulaire input, .formulaire textarea { font: inherit; color: inherit; background: transparent; padding: 12px; border: 1px solid rgba(128,128,128,.5); border-radius: 8px; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#accueil" class="logo">MOOVID</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+        <nav id="nav-menu">
+            <a href="#accueil">Accueil</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#apropos">À propos</a>
+            <a href="#contact" class="nav-contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL / HERO -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <p class="eyebrow"><span class="status-dot"></span>DISPONIBLE POUR NOUVEAUX PROJETS</p>
+            <h1>MONTAGE <span>VIDÉO</span></h1>
+            <p class="hero-description">
+                Je monte des vidéos rythmées et sous-titrées qui captent l'attention dès les premières secondes :
+                Reels, TikTok, Shorts, vidéos YouTube et publicités.
+            </p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary">Voir le portfolio</a>
+                <a href="#contact" class="btn-secondary">Me contacter</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-glow"></div>
+            <div class="video-frame" title="Cliquer pour ouvrir en grand">
+                <video src="assets/intro.mp4" autoplay muted loop playsinline></video>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>MOOVID STUDIO</span>
+            <span>DÉFILER VERS LE BAS ↓</span>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section" id="portfolio">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">PORTFOLIO</p>
+                <h2>Mes <span>créations</span></h2>
+            </div>
+            <p>Découvrez mes montages. Lancez une vidéo pour voir le rythme, les sous-titres et l'habillage.</p>
+        </div>
+
+        <div class="portfolio-grid">
+            <article class="project-card">
+                <div class="project-video" title="Cliquer pour voir en grand">
+                    <video src="assets/video1.mp4" muted loop playsinline preload="metadata"></video>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-video" title="Cliquer pour voir en grand">
+                    <video src="assets/video2.mp4" muted loop playsinline preload="metadata"></video>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-video" title="Cliquer pour voir en grand">
+                    <video src="assets/video3.mp4" muted loop playsinline preload="metadata"></video>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-video" title="Cliquer pour voir en grand">
+                    <video src="assets/video4.mp4" muted loop playsinline preload="metadata"></video>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SERVICES & TARIFS -->
+    <section class="section services" id="services">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">SERVICES &amp; TARIFS</p>
+                <h2>Mes <span>offres.</span></h2>
+            </div>
+            <p>Choisissez la formule adaptée à votre contenu et à votre rythme de publication. Pour un besoin particulier, demandez un devis.</p>
+        </div>
+
+        <div class="offres">
+            <h3>Format court (1 vidéo, jusqu'à 60 s)</h3>
+            <div class="formules">
+                <article class="formule"><h4>Essentiel</h4><p class="prix">25 €</p><ul><li>Coupes, sous-titres animés, sound design</li><li>1 révision</li><li>Livraison en 48 h</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Essentiel - Format court (1 vidéo, jusqu'à 60 s) (25 €)">Choisir</a></article>
+                <article class="formule"><h4>Standard</h4><p class="prix">35 €</p><ul><li>Essentiel + zooms et b-roll</li><li>2 révisions</li><li>Livraison en 48 h</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Standard - Format court (1 vidéo, jusqu'à 60 s) (35 €)">Choisir</a></article>
+                <article class="formule"><h4>Premium</h4><p class="prix">50 €</p><ul><li>Standard + animations graphiques et miniature</li><li>3 révisions</li><li>Livraison en 72 h</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Premium - Format court (1 vidéo, jusqu'à 60 s) (50 €)">Choisir</a></article>
+            </div>
+            <h3>Pack mensuel (vidéos jusqu'à 60 s)</h3>
+            <div class="formules">
+                <article class="formule"><h4>Essentiel</h4><p class="prix">200 €</p><ul><li>10 vidéos sous-titrées</li><li>1 révision par vidéo</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Essentiel - Pack mensuel (vidéos jusqu'à 60 s) (200 €)">Choisir</a></article>
+                <article class="formule"><h4>Standard</h4><p class="prix">280 €</p><ul><li>15 vidéos sous-titrées avec b-roll</li><li>1 révision par vidéo</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Standard - Pack mensuel (vidéos jusqu'à 60 s) (280 €)">Choisir</a></article>
+                <article class="formule"><h4>Premium</h4><p class="prix">360 €</p><ul><li>20 vidéos avec b-roll et animations</li><li>2 révisions par vidéo</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Premium - Pack mensuel (vidéos jusqu'à 60 s) (360 €)">Choisir</a></article>
+            </div>
+            <h3>Montage YouTube</h3>
+            <div class="formules">
+                <article class="formule"><h4>Essentiel</h4><p class="prix">80 €</p><ul><li>10 min : dérushage, mixage, étalonnage</li><li>1 révision</li><li>Livraison en 5 jours</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Essentiel - Montage YouTube (80 €)">Choisir</a></article>
+                <article class="formule"><h4>Standard</h4><p class="prix">120 €</p><ul><li>15 min : Essentiel + habillage graphique</li><li>2 révisions</li><li>Livraison en 6 jours</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Standard - Montage YouTube (120 €)">Choisir</a></article>
+                <article class="formule"><h4>Premium</h4><p class="prix">180 €</p><ul><li>20 min : Standard + animations et miniature</li><li>3 révisions</li><li>Livraison en 7 jours</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Premium - Montage YouTube (180 €)">Choisir</a></article>
+            </div>
+            <h3>Miniatures</h3>
+            <div class="formules">
+                <article class="formule"><h4>Essentiel</h4><p class="prix">15 €</p><ul><li>1 miniature</li><li>1 révision</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Essentiel - Miniatures (15 €)">Choisir</a></article>
+                <article class="formule"><h4>Standard</h4><p class="prix">25 €</p><ul><li>2 versions au choix</li><li>2 révisions</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Standard - Miniatures (25 €)">Choisir</a></article>
+                <article class="formule"><h4>Premium</h4><p class="prix">60 €</p><ul><li>5 miniatures</li><li>1 révision chacune</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Premium - Miniatures (60 €)">Choisir</a></article>
+            </div>
+            <h3>Vidéo publicitaire</h3>
+            <div class="formules">
+                <article class="formule"><h4>Essentiel</h4><p class="prix">40 €</p><ul><li>15 s avec texte et musique</li><li>1 révision</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Essentiel - Vidéo publicitaire (40 €)">Choisir</a></article>
+                <article class="formule"><h4>Standard</h4><p class="prix">70 €</p><ul><li>30 s avec b-roll et sous-titres</li><li>2 révisions</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Standard - Vidéo publicitaire (70 €)">Choisir</a></article>
+                <article class="formule"><h4>Premium</h4><p class="prix">120 €</p><ul><li>60 s avec animations et 2 accroches différentes</li><li>3 révisions</li></ul><a class="btn-secondary" href="#contact" data-formule="Formule Premium - Vidéo publicitaire (120 €)">Choisir</a></article>
+            </div>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section about" id="apropos">
+        <p class="eyebrow">À PROPOS</p>
+        <h2>Je transforme vos rushs en vidéos <span>qui captent.</span></h2>
+        <p>
+            Je suis monteur vidéo et je travaille sous le nom <strong>MOOVID</strong>. Créateurs, entrepreneurs et marques :
+            vous m'envoyez vos rushs, je m'occupe du rythme, des sous-titres et du son.
+            Vous recevez une vidéo prête à publier.
+        </p>
+        <a href="#contact" class="btn-secondary">Discuter de votre projet</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Un projet ?<br><span>Parlons-en.</span></h2>
+        <p>
+            Parlez-moi de votre projet : type de vidéo, durée, quantité et date souhaitée.
+            Je vous réponds sous 24 heures.
+        </p>
+        <form class="formulaire">
+            <label>Nom <input type="text" name="nom" required></label>
+            <label>Service et formule <input type="text" name="formule"></label>
+            <label>Message <textarea name="message" rows="5" required></textarea></label>
+            <button type="submit" class="btn-primary">Préparer mon e-mail</button>
+            <p>Votre messagerie va s'ouvrir : appuyez ensuite sur « Envoyer ».<br>Sinon, écrivez à <strong id="adresse-visible"></strong></p>
+        </form>
+
+        <div class="social-links">
+            <a href="https://discord.gg/Yf849cewZK" target="_blank" rel="noopener">Discord</a>
+            <a href="https://www.linkedin.com/in/tojo-nomena-276b94439" target="_blank" rel="noopener">LinkedIn</a>
+            <!-- ADRESSE E-MAIL : la modifier ici seulement -->
+            <a id="lien-email" href="mailto:tojonomena801@gmail.com">E-mail</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#accueil" class="logo">MOOVID<span>.</span></a>
+        <p>© 2026 MOOVID. Tous droits réservés.</p>
+        <a href="#accueil">Haut de page ↑</a>
+    </footer>
+
+    <!-- LECTEUR VIDÉO FORMAT D'ORIGINE -->
+    <div class="lightbox" id="video-lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Fermer la vidéo">×</button>
+        <video id="lightbox-video" controls playsinline></video>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+(() => {
+  const email = document.getElementById('lien-email').getAttribute('href').replace('mailto:', '');
+  document.getElementById('adresse-visible').textContent = email;
+
+  const lienMail = (sujet, corps) =>
+    `mailto:${email}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+
+  // Boutons « Choisir » : ouvrent un e-mail déjà rempli
+  document.querySelectorAll('[data-formule]').forEach(a => {
+    const offre = a.dataset.formule;
+    a.href = lienMail(`Commande : ${offre}`,
+      `Bonjour,\n\nJe souhaite commander : ${offre}.\n\nMon projet : \nDate souhaitée : \n\nMerci.`);
+  });
+
+  // Formulaire de contact
+  const form = document.querySelector('.formulaire');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(form);
+    window.location.href = lienMail(
+      `Demande de ${d.get('nom')}`,
+      `Nom : ${d.get('nom')}\nService : ${d.get('formule')}\n\n${d.get('message')}`);
+  });
+})();
+    </script>
+</body>
+</html>
