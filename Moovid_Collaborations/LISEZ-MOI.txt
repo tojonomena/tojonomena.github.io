@@ -1,0 +1,21 @@
+MOOVID — SITE DE COLLABORATION
+
+Fichiers :
+- index.html
+- style.css
+- script.js
+
+Dossier assets attendu à côté de ces fichiers :
+- assets/moovid.png
+- assets/intro.mp4
+- assets/video1.mp4
+- assets/video2.mp4
+- assets/video3.mp4
+- assets/video4.mp4
+
+IMPORTANT :
+1. Copiez les trois fichiers dans le dossier de votre site, en remplaçant les anciennes versions après en avoir fait une sauvegarde.
+2. Conservez votre dossier assets et ses fichiers avec les mêmes noms.
+3. Le formulaire ouvre l'application e-mail de l'utilisateur et prépare un message. Il ne transmet pas automatiquement le formulaire et ne traite aucun paiement.
+4. Les coordonnées de paiement USDT ne sont volontairement pas affichées sur le site. Elles seront communiquées au client après confirmation de la commande. Vérifiez toujours l'adresse et le réseau avant tout transfert.
+5. Les réseaux prévus dans les conditions sont TRC20, ERC20 et Solana (SPL). N'envoyez jamais un actif sur un réseau différent de celui indiqué par l'adresse de réception.

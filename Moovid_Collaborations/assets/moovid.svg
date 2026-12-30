@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Logo MOOVID">
+  <circle cx="64" cy="64" r="64" fill="#596B4F"/>
+  <path d="M33 88V44L64 70L95 44V88" fill="none" stroke="#FBF7EF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="39" r="7" fill="#B96F50"/>
+</svg>
